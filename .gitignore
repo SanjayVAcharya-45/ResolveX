@@ -24,3 +24,7 @@ build/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Python virtual environments
+myenv/
+.venv/
